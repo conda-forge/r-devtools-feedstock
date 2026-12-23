@@ -3,7 +3,7 @@
 
 package:
   name: r-devtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f677dd7d527f0e2184818edfba9bb45668e2985b76b4f5517c7ad6cff42317a2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
